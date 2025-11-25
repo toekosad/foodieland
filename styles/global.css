@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    /* border-bottom: 1px solid black; */
+}
+
+.bottom-border {
+    height: 1px;
+    width: 100%;
+    background-color: black;
+}
+
+.menu {
+    display: flex;
+    gap: 60px;
+}
+
+.menu a,
+.social-icons a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+
+}
+
+.logo h2 span {
+    color: red;
+}
+
+.logo h2 {
+    font-weight: 400;
+    font-family: "Lobster", sans-serif;
+}
+
+.social-icons {
+    display: flex;
+    gap: 40px;
+}
